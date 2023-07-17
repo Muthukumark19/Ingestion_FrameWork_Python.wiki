@@ -6,4 +6,4 @@ This wiki is dedicated for python based near real time ingestion framework.
 <br>
 **Target** --> Snowflake data warehouse.
 
-<img width="683" alt="image" src="https://github.com/Muthukumark19/Ingestion_FrameWork_Python/assets/115480125/1403ffbd-b2ed-487d-9dbc-53dbc7a376ad">
+<img width="682" alt="image" src="https://github.com/Muthukumark19/Ingestion_FrameWork_Python/assets/115480125/ef3ea444-08e5-493b-8ce8-074261b75c4b">
